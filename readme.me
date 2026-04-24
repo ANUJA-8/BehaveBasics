@@ -1,5 +1,7 @@
 1. install selenium
 2. install behave
+    command o run a single feature file: behave features\filename.feature
+    command to run all feature files: behave .\features
 3. create project
 4. install selenium packages
 5. install behave packages
@@ -13,6 +15,12 @@
      task2: to login with single username password
      task3: login with multiple username, password (multidata) in additional to task2
      task4: background- executing number of steps before each scenario
-            ex. if we have multiple scenarios in single feature file and every scenario has same steps and only the last step is different so in background we will execute the code of same steps scenario
-            Copy unimplemented code in .py file for common background 
-
+            ex. if we have multiple scenarios in single feature file and every scenario has same steps
+            and only the last step is different so in background we will execute the code of same steps scenario
+            Copy unimplemented code in .py file for common background
+     task5: Allure Reports-> Allure Report is an open-source, multi-language test reporting
+            tool that transforms raw test execution data into interactive, visual HTML reports
+            -install allure-behave
+            command to create allure-report: behave -f allure_behave.formatter:AllureFormatter -o locationWhereToCreateReports/ features
+                                             behave -f allure_behave.formatter:AllureFormatter -o locationWhereToCreateReports/ features/loginPage.features
+            command to convert .json reports into HTML format: allure serve locationOf json files/
